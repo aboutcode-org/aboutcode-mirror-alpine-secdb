@@ -3577,6 +3577,12 @@ packages:
       3.5.9-r2:
       - CVE-2026-107493
       - CVE-2026-124709
+      3.5.10-r0:
+      - CVE-2026-84785
+      - CVE-2026-84786
+      - CVE-2026-107494
+      - CVE-2026-120666
+      - CVE-2026-121482
 - pkg:
     name: openvpn-auth-ldap
     secfixes:
