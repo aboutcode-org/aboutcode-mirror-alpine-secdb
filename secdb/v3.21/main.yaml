@@ -582,6 +582,8 @@ packages:
       1.37.0-r14:
       - CVE-2024-58251
       - CVE-2025-46394
+      1.37.0-r15:
+      - CVE-2026-140044
 - pkg:
     name: bzip2
     secfixes:
@@ -4778,6 +4780,8 @@ packages:
     secfixes:
       3.38.1-r0:
       - CVE-2022-38725
+      4.8.3-r2:
+      - CVE-2026-39879
 - pkg:
     name: tar
     secfixes:

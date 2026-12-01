@@ -602,6 +602,8 @@ packages:
       1.37.0-r20:
       - CVE-2025-46394
       - CVE-2024-58251
+      1.37.0-r21:
+      - CVE-2026-140044
 - pkg:
     name: bzip2
     secfixes:
@@ -3810,6 +3812,16 @@ packages:
     secfixes:
       4.5.4-r0:
       - CVE-2024-45624
+      4.6.1-r0:
+      - CVE-2025-46801
+      4.6.8-r0:
+      - CVE-2026-92867
+      - CVE-2026-92868
+      - CVE-2026-92869
+      - CVE-2026-92870
+      - CVE-2026-92871
+      - CVE-2026-92872
+      - CVE-2026-92873
 - pkg:
     name: pjproject
     secfixes:
@@ -4856,6 +4868,8 @@ packages:
     secfixes:
       3.38.1-r0:
       - CVE-2022-38725
+      4.8.3-r2:
+      - CVE-2026-39879
 - pkg:
     name: tar
     secfixes:

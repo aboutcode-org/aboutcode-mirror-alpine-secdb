@@ -624,6 +624,8 @@ packages:
       - CVE-2024-58251
       1.37.0-r27:
       - CVE-2025-46394
+      1.37.0-r32:
+      - CVE-2026-140044
 - pkg:
     name: bzip2
     secfixes:
@@ -3676,6 +3678,9 @@ packages:
       - CVE-2026-95691
       - CVE-2026-95692
       - CVE-2026-107496
+      3.5.9-r2:
+      - CVE-2026-107493
+      - CVE-2026-124709
 - pkg:
     name: openvpn-auth-ldap
     secfixes:

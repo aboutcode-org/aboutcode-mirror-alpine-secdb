@@ -6589,6 +6589,16 @@ packages:
       - CVE-2026-61308
       - CVE-2026-70907
 - pkg:
+    name: opennebula
+    secfixes:
+      "0":
+      - CVE-2025-54955
+      - CVE-2025-56534
+      - CVE-2025-56535
+      - CVE-2025-56536
+      - CVE-2025-56537
+      - CVE-2026-84165
+- pkg:
     name: openrazer
     secfixes:
       3.4.0-r0:

@@ -633,6 +633,8 @@ packages:
       - CVE-2024-58251
       1.37.0-r27:
       - CVE-2025-46394
+      1.38.0-r9:
+      - CVE-2026-140044
 - pkg:
     name: bzip2
     secfixes:
