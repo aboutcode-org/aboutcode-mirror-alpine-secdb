@@ -3748,6 +3748,9 @@ packages:
       - CVE-2026-95691
       - CVE-2026-95692
       - CVE-2026-107496
+      3.5.9-r2:
+      - CVE-2026-107493
+      - CVE-2026-124709
 - pkg:
     name: openvpn-auth-ldap
     secfixes:
@@ -5202,6 +5205,8 @@ packages:
     secfixes:
       3.38.1-r0:
       - CVE-2022-38725
+      4.13.0-r0:
+      - CVE-2026-39879
 - pkg:
     name: tar
     secfixes:

@@ -1114,6 +1114,20 @@ packages:
       0.14.1-r0:
       - CVE-2024-52594
 - pkg:
+    name: deno
+    secfixes:
+      2.9.8-r0:
+      - CVE-2026-44726
+      - CVE-2026-49401
+      - CVE-2026-49402
+      - CVE-2026-49406
+      - CVE-2026-49411
+      - CVE-2026-49440
+      - CVE-2026-49859
+      - CVE-2026-49860
+      - CVE-2026-49983
+      - CVE-2026-55517
+- pkg:
     name: diffoscope
     secfixes:
       256-r0:
