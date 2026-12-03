@@ -5072,6 +5072,8 @@ packages:
       - CVE-2019-3902
       6.9.4-r0:
       - CVE-2025-2361
+      7.2.5-r0:
+      - CVE-2026-124851
 - pkg:
     name: mingw-w64-binutils
     secfixes:
