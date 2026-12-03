@@ -2142,6 +2142,13 @@ packages:
       - CVE-2026-46675
       - CVE-2026-40930
 - pkg:
+    name: librelp
+    secfixes:
+      1.11.0-r0:
+      - CVE-2026-132889
+      1.15.0-r0:
+      - CVE-2026-132888
+- pkg:
     name: libretls
     secfixes:
       3.5.1-r0:

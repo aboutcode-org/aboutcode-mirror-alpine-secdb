@@ -2319,6 +2319,12 @@ packages:
       1.6.59-r0:
       - CVE-2026-46675
 - pkg:
+    name: librelp
+    secfixes:
+      "0":
+      - CVE-2026-132888
+      - CVE-2026-132889
+- pkg:
     name: libseccomp
     secfixes:
       2.4.0-r0:
@@ -4074,6 +4080,12 @@ packages:
       6.0.8-r0:
       - CVE-2026-14741
 - pkg:
+    name: perl-io-socket-ssl
+    secfixes:
+      2.093-r2:
+      - CVE-2026-129891
+      - CVE-2026-129892
+- pkg:
     name: perl-javascript-minifier-xs
     secfixes:
       0.16-r0:
@@ -5322,6 +5334,8 @@ packages:
       - CVE-2018-14938
       1.5.0-r1:
       - CVE-2018-18409
+      1.7.0-r0:
+      - CVE-2026-119600
 - pkg:
     name: tiff
     secfixes:
