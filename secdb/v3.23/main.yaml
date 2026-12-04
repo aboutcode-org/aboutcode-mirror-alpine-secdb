@@ -6246,6 +6246,9 @@ packages:
       - CVE-2026-119781 XSA-535
       - CVE-2026-119782 XSA-535
       - CVE-2026-119783 XSA-535
+      4.20.5-r1:
+      - CVE-2026-142563 XSA-542
+      - CVE-2026-142564 XSA-543
 - pkg:
     name: xkbcomp
     secfixes:
