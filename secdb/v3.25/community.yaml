@@ -9800,7 +9800,9 @@ packages:
     name: sudo-rs
     secfixes:
       0.2.15-r0:
-      - GHSA-f42v-x7gq-phc8
+      - CVE-2026-120696
+      0.2.16-r0:
+      - GHSA-phfg-q9x5-3w7c
 - pkg:
     name: sudo
     secfixes:
