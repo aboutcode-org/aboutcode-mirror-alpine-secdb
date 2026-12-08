@@ -9327,6 +9327,8 @@ packages:
     secfixes:
       3.27.3-r0:
       - CVE-2026-103060
+      3.28.1-r0:
+      - CVE-2026-141265
 - pkg:
     name: recutils
     secfixes:
