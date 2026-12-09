@@ -9104,6 +9104,11 @@ packages:
       - CVE-2026-141847
       - CVE-2026-141903
 - pkg:
+    name: qt6-qtwebsockets
+    secfixes:
+      6.12.1-r0:
+      - CVE-2026-114369
+- pkg:
     name: quassel
     secfixes:
       0.13.1-r6:
