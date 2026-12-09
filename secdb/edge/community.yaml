@@ -1462,6 +1462,30 @@ packages:
       - CVE-2026-114158
       - CVE-2026-114159
       - CVE-2026-118741
+      10.0.16-r0:
+      - CVE-2026-133284
+      - CVE-2026-133298
+      - CVE-2026-133290
+      - CVE-2026-133291
+      - CVE-2026-136581
+      - CVE-2026-136568
+      - CVE-2026-133295
+      - CVE-2026-136567
+      - CVE-2026-133296
+      - CVE-2026-133301
+      - CVE-2026-133288
+      - CVE-2026-133292
+      - CVE-2026-133299
+      - CVE-2026-133285
+      - CVE-2026-128145
+      - CVE-2026-133297
+      - CVE-2026-133286
+      - CVE-2026-133287
+      - CVE-2026-136570
+      - CVE-2026-133289
+      - CVE-2026-133293
+      - CVE-2026-135352
+      - CVE-2026-139922
 - pkg:
     name: dotnet11-runtime
     secfixes:
@@ -2699,6 +2723,13 @@ packages:
       - CVE-2026-97041
       - CVE-2026-97042
       - CVE-2026-97043
+      1.27.5-r0:
+      - CVE-2026-97044
+      - CVE-2026-97047
+      - CVE-2026-97048
+      - CVE-2026-97049
+      - CVE-2026-97050
+      - CVE-2026-97053
 - pkg:
     name: gpgme
     secfixes:
@@ -3434,6 +3465,53 @@ packages:
       - GHSA-f7xp-22ph-v444
       - GHSA-pf5w-m8m6-5265
       - GHSA-x6pw-mh5w-pq73
+      7.7.0-r0:
+      - CVE-2026-115843
+      - CVE-2026-127154
+      - CVE-2026-127156
+      - GHSA-28m6-7v43-rr8m
+      - GHSA-42x8-664j-84w8
+      - GHSA-4375-qwr5-8vjj
+      - GHSA-992p-fqxp-43w6
+      - GHSA-9m5m-cr24-m367
+      - GHSA-cm79-v2v8-5grh
+      - GHSA-fg2p-r659-c4q8
+      - GHSA-hm9p-jjr8-3jp8
+      - GHSA-hw96-p258-g4jg
+      - GHSA-mmh3-jfjc-6vc2
+      - GHSA-xw8w-vwh3-9w5v
+      - CVE-2026-127162
+      - GHSA-37v2-35hc-m379
+      - GHSA-44g3-g988-46rg
+      - GHSA-48vp-j46r-q79m
+      - GHSA-4j59-4pqh-f3qm
+      - GHSA-5jh2-v77p-jr6q
+      - GHSA-5pf7-5wqc-rp52
+      - GHSA-63p9-v6jg-fvvp
+      - GHSA-6g98-m9m8-cggj
+      - GHSA-8553-6xmq-7g3g
+      - GHSA-8m9x-vx2q-7f9q
+      - GHSA-cp5w-98j2-x2hv
+      - GHSA-gg58-ppxh-6h48
+      - GHSA-j5qp-xv8h-whfp
+      - GHSA-p8fx-6xxm-25wh
+      - GHSA-r69f-pwfc-cwrr
+      - GHSA-wgg4-rrw6-c64w
+      - GHSA-whqq-3g5w-5p5w
+      - GHSA-wm96-rxh7-f5w2
+      - CVE-2026-115842
+      - GHSA-23fc-ggg4-5r2r
+      - GHSA-3c9p-936j-gv99
+      - GHSA-3jgx-fpg2-x499
+      - GHSA-537m-jhcr-hxmm
+      - GHSA-7643-2vqq-56p3
+      - GHSA-92jx-73cc-wf5v
+      - GHSA-9pvj-5r2h-r873
+      - GHSA-chhj-pwx6-9cx3
+      - GHSA-cwm9-v375-rgvv
+      - GHSA-cxqx-x785-5926
+      - GHSA-r69q-f272-2qmr
+      - GHSA-v855-hxm9-5pwg
 - pkg:
     name: incus
     secfixes:
@@ -5486,6 +5564,24 @@ packages:
       - CVE-2026-106070
       - CVE-2026-106071
       - CVE-2026-106073
+      26.15.0-r0:
+      - CVE-2026-143941
+      - CVE-2026-143942
+      - CVE-2026-143943
+      - CVE-2026-143948
+      - CVE-2026-143884
+      - CVE-2026-143936
+      - CVE-2026-143937
+      - CVE-2026-143938
+      - CVE-2026-143940
+      - CVE-2026-143946
+      - CVE-2026-143947
+      - CVE-2026-143949
+      - CVE-2026-144275
+      - CVE-2026-144276
+      - CVE-2026-144277
+      - CVE-2026-144283
+      - CVE-2026-123873
 - pkg:
     name: npm
     secfixes:
