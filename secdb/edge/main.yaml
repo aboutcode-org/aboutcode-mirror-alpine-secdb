@@ -4201,6 +4201,13 @@ packages:
       - CVE-2026-57076
       - CVE-2026-57077
 - pkg:
+    name: perl-yaml-tiny
+    secfixes:
+      1.78-r0:
+      - CVE-2026-147192
+      - CVE-2026-147836
+      - CVE-2026-147837
+- pkg:
     name: perl-yaml
     secfixes:
       1.320.0-r0:

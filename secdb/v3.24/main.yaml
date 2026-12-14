@@ -6152,6 +6152,11 @@ packages:
       - CVE-2026-142563 XSA-542
       - CVE-2026-142564 XSA-543
 - pkg:
+    name: xfsprogs
+    secfixes:
+      7.0.1-r1:
+      - CVE-2026-108472
+- pkg:
     name: xkbcomp
     secfixes:
       1.5.0-r0:
