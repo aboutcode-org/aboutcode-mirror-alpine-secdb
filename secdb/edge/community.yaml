@@ -6775,6 +6775,11 @@ packages:
       1.11.4-r0:
       - CVE-2025-61728
 - pkg:
+    name: openvpn-auth-oauth2
+    secfixes:
+      "0":
+      - CVE-2026-41070
+- pkg:
     name: openvswitch
     secfixes:
       2.12.1-r0:
@@ -7000,6 +7005,8 @@ packages:
       - CVE-2021-22204
       12.40-r0:
       - CVE-2022-23935
+      13.68-r0:
+      - CVE-2026-151084
 - pkg:
     name: perl-net-netmask
     secfixes:

@@ -6949,6 +6949,8 @@ packages:
       - CVE-2021-22204
       12.40-r0:
       - CVE-2022-23935
+      13.68-r0:
+      - CVE-2026-151084
 - pkg:
     name: perl-net-netmask
     secfixes:
