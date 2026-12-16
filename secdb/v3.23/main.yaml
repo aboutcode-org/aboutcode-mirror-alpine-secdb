@@ -6328,6 +6328,8 @@ packages:
       - CVE-2026-119788 XSA-539
       - CVE-2026-142560 XSA-540
       - CVE-2026-142562 XSA-541
+      4.20.5-r4:
+      - CVE-2026-142569 XSA-552
 - pkg:
     name: xfsprogs
     secfixes:
