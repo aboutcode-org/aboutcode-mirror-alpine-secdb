@@ -660,6 +660,8 @@ packages:
       - CVE-2026-38754
       1.38.0-r9:
       - CVE-2026-140044
+      1.38.0-r10:
+      - CVE-2026-38753
 - pkg:
     name: bzip2
     secfixes:
