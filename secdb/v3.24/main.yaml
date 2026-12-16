@@ -5111,6 +5111,8 @@ packages:
       - CVE-2026-119378
       - CVE-2026-119379
       - CVE-2026-119591
+      3.54.1-r1:
+      - CVE-2026-119586
 - pkg:
     name: squashfs-tools
     secfixes:
