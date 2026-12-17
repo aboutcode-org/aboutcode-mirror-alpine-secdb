@@ -662,6 +662,12 @@ packages:
       - CVE-2026-140044
       1.38.0-r10:
       - CVE-2026-38753
+      1.38.0-r11:
+      - CVE-2025-60876
+      1.38.0-r12:
+      - CVE-2026-124747
+      1.38.0-r13:
+      - CVE-2026-38755
 - pkg:
     name: bzip2
     secfixes:
@@ -4033,6 +4039,18 @@ packages:
       - CVE-2026-120640
       - CVE-2026-120641
       - CVE-2026-120642
+- pkg:
+    name: perl-clone
+    secfixes:
+      0.53-r0:
+      - CVE-2026-151077
+      - CVE-2026-151078
+      - CVE-2026-151079
+      - CVE-2026-151080
+      - CVE-2026-151081
+      - CVE-2026-151082
+      - CVE-2026-149919
+      - CVE-2026-149919
 - pkg:
     name: perl-compress-raw-zlib
     secfixes:
