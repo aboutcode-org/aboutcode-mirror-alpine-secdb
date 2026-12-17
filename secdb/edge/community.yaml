@@ -11592,6 +11592,9 @@ packages:
     secfixes:
       4.45.1-r0:
       - CVE-2024-45338
+      4.54.3-r0:
+      - CVE-2026-97044
+      - CVE-2026-97047
 - pkg:
     name: yt-dlp
     secfixes:
