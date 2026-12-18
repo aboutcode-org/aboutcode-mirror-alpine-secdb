@@ -5614,6 +5614,8 @@ packages:
       - CVE-2026-144277
       - CVE-2026-144283
       - CVE-2026-123873
+      26.15.1-r0:
+      - CVE-2026-143945
 - pkg:
     name: npm
     secfixes:
@@ -9709,6 +9711,8 @@ packages:
       - CVE-2026-119101
       1.6.0-r0:
       - CVE-2026-135844
+      1.6.1-r0:
+      - CVE-2026-151720
 - pkg:
     name: rxvt-unicode
     secfixes:

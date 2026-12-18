@@ -9127,6 +9127,8 @@ packages:
       - CVE-2026-41579
       1.4.4-r0:
       - CVE-2026-119101
+      1.4.5-r0:
+      - CVE-2026-151720
 - pkg:
     name: rxvt-unicode
     secfixes:
