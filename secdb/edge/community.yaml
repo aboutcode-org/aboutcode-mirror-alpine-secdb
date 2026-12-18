@@ -7037,6 +7037,8 @@ packages:
       - CVE-2026-18089
       - CVE-2026-18092
       - CVE-2026-18108
+      0.90-r0:
+      - CVE-2026-151127
 - pkg:
     name: perl-plack
     secfixes:
@@ -7235,6 +7237,22 @@ packages:
       - CVE-2026-129501, GHSA-x8r7-mg3g-74hg
       - CVE-2026-129506, GHSA-4646-p932-gw34
       - CVE-2026-129538, GHSA-5j3f-64r7-f564
+      8.4.29-r0:
+      - CVE-2024-8928 GHSA-626f-5vcj-8h2p
+      - CVE-2026-128988 GHSA-8w5p-3fr7-83xp
+      - CVE-2026-150185 GHSA-m3cg-vcm6-v2vc
+      - CVE-2026-150387 GHSA-q8fm-p8fx-h6r6
+      - CVE-2026-150630 GHSA-q3c8-9r63-7m6r
+      - CVE-2026-150690 GHSA-846w-7xwm-8x7c
+      - CVE-2026-150691 GHSA-72xx-jh52-448m
+      - CVE-2026-150728 GHSA-8mvj-9vcm-2r68
+      - CVE-2026-150739 GHSA-2cjx-4p9f-p5vq
+      - CVE-2026-151055 GHSA-m3cq-rxj5-32q9
+      - CVE-2026-151056 GHSA-2j6r-mvv5-p6pf
+      - CVE-2026-151070 GHSA-2pc2-jj6q-5rph
+      - CVE-2026-151083 GHSA-588p-2r25-9crr
+      - CVE-2026-151112 GHSA-jh9v-8282-q3w8
+      - CVE-2026-151113 GHSA-6mvj-rw88-vq2q
 - pkg:
     name: php85
     secfixes:
@@ -7294,6 +7312,22 @@ packages:
       - CVE-2026-129501 GHSA-x8r7-mg3g-74hg
       - CVE-2026-129506 GHSA-4646-p932-gw34
       - CVE-2026-129538 GHSA-5j3f-64r7-f564
+      8.5.14-r0:
+      - CVE-2024-8928 GHSA-626f-5vcj-8h2p
+      - CVE-2026-128988 GHSA-8w5p-3fr7-83xp
+      - CVE-2026-150185 GHSA-m3cg-vcm6-v2vc
+      - CVE-2026-150387 GHSA-q8fm-p8fx-h6r6
+      - CVE-2026-150630 GHSA-q3c8-9r63-7m6r
+      - CVE-2026-150690 GHSA-846w-7xwm-8x7c
+      - CVE-2026-150691 GHSA-72xx-jh52-448m
+      - CVE-2026-150728 GHSA-8mvj-9vcm-2r68
+      - CVE-2026-150739 GHSA-2cjx-4p9f-p5vq
+      - CVE-2026-151055 GHSA-m3cq-rxj5-32q9
+      - CVE-2026-151056 GHSA-2j6r-mvv5-p6pf
+      - CVE-2026-151070 GHSA-2pc2-jj6q-5rph
+      - CVE-2026-151083 GHSA-588p-2r25-9crr
+      - CVE-2026-151112 GHSA-jh9v-8282-q3w8
+      - CVE-2026-151113 GHSA-6mvj-rw88-vq2q
 - pkg:
     name: phpmyadmin
     secfixes:
@@ -9770,6 +9804,8 @@ packages:
       - CVE-2017-12424
       4.13-r4:
       - CVE-2023-29383
+      4.20.5-r0:
+      - CVE-2026-150246
 - pkg:
     name: singularity
     secfixes:
@@ -10055,6 +10091,14 @@ packages:
       - ELEMENTSEC-2026-1751 GHSA-jhcg-5392-5mjw
       - ELEMENTSEC-2026-1703 GHSA-vh4c-pqh4-w3wq
       - ELEMENTSEC-2026-1760 GHSA-hgcg-p9gx-fq5f
+      1.167.1-r0:
+      - GHSA-8rmq-64fp-85fp
+      - GHSA-gww6-985p-v6q7
+      - GHSA-x5rg-w87j-96q7
+      - GHSA-85qm-j8xp-c5c8
+      - GHSA-5932-7xvf-gh5q
+      - GHSA-g6m5-2jr6-xcjx
+      - RUSTSEC-2026-0650
 - pkg:
     name: syncthing
     secfixes:

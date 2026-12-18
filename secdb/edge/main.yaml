@@ -1395,6 +1395,11 @@ packages:
       0.11.2-r2:
       - CVE-2021-32749
 - pkg:
+    name: fcgi
+    secfixes:
+      2.4.11-r0:
+      - CVE-2025-23016
+- pkg:
     name: file
     secfixes:
       5.36-r0:
@@ -3448,6 +3453,8 @@ packages:
       - CVE-2026-144277
       - CVE-2026-144283
       - CVE-2026-123873
+      26.15.1-r0:
+      - CVE-2026-143945
 - pkg:
     name: nrpe
     secfixes:
