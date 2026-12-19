@@ -7017,6 +7017,13 @@ packages:
       - CVE-2026-58101
       - CVE-2026-58102
 - pkg:
+    name: perl-dancer
+    secfixes:
+      1.3523-r0:
+      - GHSA-grm3-cvrg-rr33
+      - CVE-2026-5080
+      - CVE-2026-154970
+- pkg:
     name: perl-data-dump
     secfixes:
       1.28-r0:
