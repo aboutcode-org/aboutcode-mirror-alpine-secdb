@@ -4242,6 +4242,11 @@ packages:
       - CVE-2026-64193
       - CVE-2026-64194
 - pkg:
+    name: perl-net-ssleay
+    secfixes:
+      2.0.0-r0:
+      - CVE-2026-92292
+- pkg:
     name: perl-timedate
     secfixes:
       2.36-r0:
