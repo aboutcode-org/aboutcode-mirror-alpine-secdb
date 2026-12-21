@@ -1569,6 +1569,8 @@ packages:
       - CVE-2021-27219 GHSL-2021-045
       2.80.1-r0:
       - CVE-2024-34397
+      2.88.4-r1:
+      - CVE-2026-58016
 - pkg:
     name: gmp
     secfixes:
