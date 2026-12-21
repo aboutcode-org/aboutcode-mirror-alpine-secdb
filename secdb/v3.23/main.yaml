@@ -3041,6 +3041,8 @@ packages:
     secfixes:
       "0":
       - CVE-2022-26635
+      1.6.47-r0:
+      - CVE-2026-151645
 - pkg:
     name: mini_httpd
     secfixes:

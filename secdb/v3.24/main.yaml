@@ -2958,6 +2958,8 @@ packages:
     secfixes:
       "0":
       - CVE-2022-26635
+      1.6.47-r0:
+      - CVE-2026-151645
 - pkg:
     name: mini_httpd
     secfixes:
@@ -5338,6 +5340,11 @@ packages:
       - CVE-2022-38725
       4.11.0-r1:
       - CVE-2026-39879
+- pkg:
+    name: talloc
+    secfixes:
+      2.6.0-r0:
+      - CVE-2026-151236
 - pkg:
     name: tar
     secfixes:
