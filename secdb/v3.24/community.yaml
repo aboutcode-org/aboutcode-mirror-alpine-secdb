@@ -966,6 +966,10 @@ packages:
       - GHSA-5p7c-hggf-c748
       - GHSA-8647-2jxj-p2rc
       - GHSA-hc94-p972-ch66
+      2.3.9-r0:
+      - CVE-2026-53490
+      - CVE-2026-156993
+      - CVE-2026-156994
 - pkg:
     name: coredns
     secfixes:
