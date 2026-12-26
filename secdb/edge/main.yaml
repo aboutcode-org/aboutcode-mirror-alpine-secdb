@@ -4214,6 +4214,14 @@ packages:
       6.11-r0:
       - CVE-2014-3230
 - pkg:
+    name: perl-mime-lite
+    secfixes:
+      3.039-r0:
+      - CVE-2026-118506
+      - CVE-2026-118507
+      - CVE-2026-118508
+      - CVE-2026-118509
+- pkg:
     name: perl-mime-tools
     secfixes:
       5.522-r0:
