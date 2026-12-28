@@ -7101,10 +7101,36 @@ packages:
       1.28-r0:
       - CVE-2026-133443
 - pkg:
+    name: perl-email-mime-contenttype
+    secfixes:
+      1.029-r0:
+      - CVE-2026-120614
+      - CVE-2026-120617
+      - CVE-2026-120618
+- pkg:
     name: perl-email-mime
     secfixes:
       1.954-r0:
       - CVE-2024-4140
+      1.955-r0:
+      - CVE-2026-120363
+      - CVE-2026-120603
+      - CVE-2026-120604
+      - CVE-2026-120605
+      - CVE-2026-120606
+      - CVE-2026-120607
+      - CVE-2026-120608
+      - CVE-2026-120609
+      - CVE-2026-120610
+      - CVE-2026-120615
+      - CVE-2026-120616
+- pkg:
+    name: perl-email-simple
+    secfixes:
+      2.220-r0:
+      - CVE-2026-120599
+      - CVE-2026-120600
+      - CVE-2026-120610
 - pkg:
     name: perl-file-find-rule
     secfixes:
@@ -7164,6 +7190,8 @@ packages:
       - CVE-2026-121007
       - CVE-2026-121008
       - CVE-2026-121009
+      2.000004-r0:
+      - CVE-2026-159183
 - pkg:
     name: perl-starlet
     secfixes:
