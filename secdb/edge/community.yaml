@@ -7159,6 +7159,8 @@ packages:
       - CVE-2026-18108
       0.90-r0:
       - CVE-2026-151127
+      0.91-r0:
+      - CVE-2026-160917
 - pkg:
     name: perl-plack
     secfixes:
