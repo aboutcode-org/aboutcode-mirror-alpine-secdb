@@ -3081,6 +3081,8 @@ packages:
       - CVE-2026-40200
       1.2.6-r6:
       - CVE-2026-107891
+      1.2.6-r9:
+      - OVE-20261229-0001
 - pkg:
     name: ncurses
     secfixes:
@@ -4808,6 +4810,11 @@ packages:
     secfixes:
       0.14.0-r0:
       - CVE-2023-35789
+      0.18.2-r0:
+      - CVE-2026-61547
+      - CVE-2026-59986
+      - CVE-2026-44236
+      - CVE-2026-44235
 - pkg:
     name: radvd
     secfixes:
@@ -5195,6 +5202,11 @@ packages:
       - CVE-2025-46802
       - CVE-2025-23395
 - pkg:
+    name: ser2net
+    secfixes:
+      4.6.11-r0:
+      - CVE-2026-146756
+- pkg:
     name: snmptt
     secfixes:
       1.4.2-r0:
@@ -5344,6 +5356,9 @@ packages:
       - CVE-2026-119591
       3.55.0-r0:
       - CVE-2026-119586
+      3.55.0-r1:
+      - CVE-2026-154739
+      - CVE-2026-154740
 - pkg:
     name: squashfs-tools
     secfixes:

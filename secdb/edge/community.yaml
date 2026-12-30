@@ -3123,6 +3123,8 @@ packages:
       - CVE-2021-32690
       3.18.4-r0:
       - CVE-2025-53547
+      3.21.0-r0:
+      - CVE-2026-35206
 - pkg:
     name: hermes
     secfixes:

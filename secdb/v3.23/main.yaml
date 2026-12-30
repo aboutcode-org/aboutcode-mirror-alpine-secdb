@@ -3103,6 +3103,8 @@ packages:
       - CVE-2026-40200
       1.2.5-r24:
       - CVE-2026-107891
+      1.2.5-r25:
+      - OVE-20261229-0001
 - pkg:
     name: ncurses
     secfixes:
