@@ -4475,6 +4475,12 @@ packages:
       - CVE-2026-34073
       - CVE-2026-39892
 - pkg:
+    name: py3-dnspython
+    secfixes:
+      2.8.0-r2:
+      - CVE-2026-128089
+      - CVE-2026-114605
+- pkg:
     name: py3-idna
     secfixes:
       3.7-r0:
