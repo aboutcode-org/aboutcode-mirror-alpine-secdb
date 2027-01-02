@@ -8032,6 +8032,12 @@ packages:
       2.9.0-r0:
       - CVE-2026-31899
 - pkg:
+    name: py3-cbor2
+    secfixes:
+      6.4.0-r0:
+      - GHSA-99m7-8jhv-5j97
+      - GHSA-rhh2-gg8m-rp6j
+- pkg:
     name: py3-daphne
     secfixes:
       4.2.3-r0:
